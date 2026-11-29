@@ -27,7 +27,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Query-farm/grainlift
-          ref: 6d2e8cca9cc149cbc6352b87e5c1a0318cd7136c
+          ref: d8d5119ed71f66f401402e0ef2e257866ef3fba3 # v2.0: Grainlift protocol 0.5
           path: native-driver
           persist-credentials: false
       - uses: actions/setup-go@924ae3a1cded613372ab5595356fb5720e22ba16 # v6.5.0
@@ -77,7 +77,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: Query-farm/grainlift
-          ref: 6d2e8cca9cc149cbc6352b87e5c1a0318cd7136c
+          ref: d8d5119ed71f66f401402e0ef2e257866ef3fba3 # v2.0: Grainlift protocol 0.5
           path: grainlift
           persist-credentials: false
       - name: Check out the Iroh bridge

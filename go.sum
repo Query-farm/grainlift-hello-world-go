@@ -1,7 +1,7 @@
-github.com/Query-farm/grainlift-go v0.2.1 h1:9szWlIueb6YCdVfa4FnkW9mE0Ljgxs65Q06cjzbH4nE=
-github.com/Query-farm/grainlift-go v0.2.1/go.mod h1:X0aAq6BD5wz4obveWs4708Zf9PbPfc9/pZSPV/z6Py0=
-github.com/Query-farm/vgi-rpc-go v0.30.1 h1:QC4/JZUr4QIgwBpLaOs31xfNfPvDkAK4pjt1LhIttaw=
-github.com/Query-farm/vgi-rpc-go v0.30.1/go.mod h1:/7M2bvcmgZ56Cb8qsxlC8AmpNU3s/k2vcmKvxqM778U=
+github.com/Query-farm/grainlift-go v0.4.0 h1:mKu6JChz4FsgPxyNVGXmwz5T2vMS1d24eMkbGzRQvp4=
+github.com/Query-farm/grainlift-go v0.4.0/go.mod h1:EI/j9tnV+k5T/ZYBTiJ4lbmtavuZtuduxe/VB0pEOy8=
+github.com/Query-farm/vgi-rpc-go v0.38.1 h1:45gOh3EusbBxX4sjPVVK5kb3wZ5GdMupHiv0ejNh9gU=
+github.com/Query-farm/vgi-rpc-go v0.38.1/go.mod h1:/7M2bvcmgZ56Cb8qsxlC8AmpNU3s/k2vcmKvxqM778U=
 github.com/andybalholm/brotli v1.2.2 h1:HzTuoo2ErYQqf5qvcJInB8uvqSVxRttzkFexPWtnceM=
 github.com/andybalholm/brotli v1.2.2/go.mod h1:rzTDkvFWvIrjDXZHkuS16NPggd91W3kUSvPlQ1pLaKY=
 github.com/apache/arrow-adbc/go/adbc v1.12.0 h1:1S7h8M12a+JZPuduuBo0kIQIRq+4heUikMnHBQ9seXE=

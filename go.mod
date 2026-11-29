@@ -3,8 +3,8 @@ module github.com/Query-farm/grainlift-hello-world-go
 go 1.26.0
 
 require (
-	github.com/Query-farm/grainlift-go v0.2.1
-	github.com/Query-farm/vgi-rpc-go v0.30.1
+	github.com/Query-farm/grainlift-go v0.4.0
+	github.com/Query-farm/vgi-rpc-go v0.38.1
 	github.com/apache/arrow-adbc/go/adbc v1.12.0
 	github.com/apache/arrow-go/v18 v18.7.0
 )
