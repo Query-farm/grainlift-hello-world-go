@@ -80,15 +80,16 @@ func TestSQLExampleInHaybarn(t *testing.T) {
 			{"number": json.Number("2497"), "total": json.Number("3118753")},
 		},
 	}
-	if !reflect.DeepEqual(results[:3], want) {
-		t.Fatalf("got %v, want %v", results[:3], want)
+	// CREATE SECRET reports its success first; DETACH prints nothing.
+	if len(results[0]) != 1 || len(results[0][0]) != 1 {
+		t.Fatalf("create secret: %v", results[0])
 	}
-	if len(results[3]) != 1 || len(results[3][0]) != 1 {
-		t.Fatalf("disconnect: %v", results[3])
-	}
-	for _, disconnected := range results[3][0] {
-		if disconnected != true {
-			t.Fatalf("disconnect: %v", results[3])
+	for _, created := range results[0][0] {
+		if created != true {
+			t.Fatalf("create secret: %v", results[0])
 		}
+	}
+	if !reflect.DeepEqual(results[1:], want) {
+		t.Fatalf("got %v, want %v", results[1:], want)
 	}
 }

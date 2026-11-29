@@ -33,7 +33,9 @@ In a second terminal, run [`examples/query.sql`](examples/query.sql):
     export GRAINLIFT_DRIVER=$PWD/../grainlift/target/debug/libadbc_driver_grainlift.dylib  # .so on Linux
     uvx haybarn-cli < examples/query.sql
 
-The same script runs unchanged in the DuckDB CLI. It prints:
+It uses the attachment API of `adbc_scanner` for Haybarn 2.0 and DuckDB 2.0
+(the DuckDB CLI installs the extension from the `query_farm` repository; see
+the script's header). It prints:
 
     ┌───────────────┐
     │    message    │
